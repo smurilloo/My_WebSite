@@ -303,9 +303,9 @@ const WALLS = [
       const t = txt($('span', r)).replace(/[ ·]+$/, '');
       const h = text(g, t, 70, y, TW - 140, { size: 84, min: 56, weight: 500, lh: 1.12, maxH: 300, spacing: -2, color: C.fg });
       zones.push({ x: 60, y: y - 6, w: TW - 120, h: h + 12 });
-      y += h + 56;
+      y += h + 36;
     });
-    let bx = 70, by = y + 24;
+    let bx = 70, by = y + 8;
     $$('#stack .badge').forEach(b => {
       const tag = txt($('span', b)), name = txt(b).replace(tag, '').trim();
       g.font = `400 34px ${SANS}`; if ('letterSpacing' in g) g.letterSpacing = '0px';

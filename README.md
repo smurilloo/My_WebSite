@@ -2,7 +2,7 @@
 
 Sitio personal de **Samuel Murillo Ospina** — Senior MLOps Engineer.
 Servicios: sistemas de trading algorítmico, agentes de IA / LLMs, MLOps y CI/CD,
-Data Engineering en Azure + Databricks, ML aplicado e infraestructura.
+Data Engineering en Databricks, Azure, GCP, AWS y Snowflake, ML aplicado e infraestructura.
 
 Sitio estático (HTML + CSS + JS) con fondo WebGL en Three.js (shaders con ruido
 simplex, partículas y transiciones por sección), preloader, cursor personalizado,
